@@ -11,5 +11,5 @@ clients:
   - name: vive-swipe
     repo: minhduc1395/vive-swipe
     tech_lead: WEB (VIVE)
-    auto_merge: false  # WEB duyệt và merge
-    active: true    # 20/11: nhận job khi WEB gắn status:ready; WEB duyệt và merge
+    auto_merge: true   # BOD 18/12: QA-PASS thì lịch QA tự merge (squash), không qua WEB
+    active: true    # 20/11: nhận job khi WEB gắn status:ready; từ 18/12 không cần WEB duyệt merge

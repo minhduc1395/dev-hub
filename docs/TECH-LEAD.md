@@ -13,7 +13,7 @@ Theo `docs/ONBOARDING.md`. DIR chạy script; Tech Lead điền `CLAUDE.md` (dư
 
 ## Hằng ngày
 - Trả lời `BLOCKED` trong ngày.
-- Merge PR có `QA-PASS` sau khi tự xem nhanh; deploy theo lịch của dự án.
+- Khách `auto_merge: false`: merge PR có `QA-PASS` sau khi tự xem nhanh. Khách `auto_merge: true` (sandbox, vive-swipe từ 18/12): lịch QA tự merge, Tech Lead không cần merge. Deploy theo lịch của dự án.
 - Đóng issue, kiểm gói module đã cập nhật.
 - Mốc đáng kể (tính năng xong, bản phát hành, sự cố) thì ghi 1 dòng Nhật ký Team Hub. Không ghi từng job.
 
